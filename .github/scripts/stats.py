@@ -15,7 +15,7 @@ query($login:String!){user(login:$login){
     totalCount
     nodes{stargazerCount languages(first:6,orderBy:{field:SIZE,direction:DESC}){edges{size node{name color}}}}
   }
-  contributionsCollection{
+  contributionsCollection(includePrivateContributions:true){
     totalCommitContributions
     contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}
   }
