@@ -27,7 +27,22 @@ req = urllib.request.Request(
 )
 data = json.load(urllib.request.urlopen(req, timeout=30))
 if "errors" in data:
-    sys.exit(json.dumps(data["errors"]))
+    # A repository-scoped GITHUB_TOKEN may not be allowed to read private
+    # contribution totals. Fall back to public contributions so the card
+    # still builds; use a user-owned PAT with read:user as GH_STATS_TOKEN
+    # to include private contributions.
+    QUERY_PUBLIC = QUERY.replace(
+        "contributionsCollection(includePrivateContributions:true)",
+        "contributionsCollection"
+    )
+    req = urllib.request.Request(
+        "https://api.github.com/graphql",
+        data=json.dumps({"query": QUERY_PUBLIC, "variables": {"login": USER}}).encode(),
+        headers={"Authorization": f"bearer {TOKEN}", "Content-Type": "application/json", "User-Agent": "profile-stats"},
+    )
+    data = json.load(urllib.request.urlopen(req, timeout=30))
+    if "errors" in data:
+        sys.exit(json.dumps(data["errors"]))
 u = data["data"]["user"]
 repos = u["repositories"]["nodes"]
 stars = sum(r["stargazerCount"] for r in repos)
