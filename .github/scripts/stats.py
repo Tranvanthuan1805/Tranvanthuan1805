@@ -2,10 +2,13 @@
 import json, os, sys, urllib.request, datetime
 
 USER = os.environ.get("GH_USER", "Tranvanthuan1805")
-TOKEN = os.environ["GITHUB_TOKEN"]
+TOKEN = os.environ.get("GH_STATS_TOKEN") or os.environ["GITHUB_TOKEN"]
 OUT = sys.argv[1] if len(sys.argv) > 1 else "dist"
 os.makedirs(OUT, exist_ok=True)
 
+# GitHub's GraphQL contributionsCollection does not accept an
+# includePrivateContributions argument. Private contributions are included
+# by default in the authenticated user's contribution collection visibility.
 QUERY = """
 query($login:String!){user(login:$login){
   followers{totalCount}
@@ -15,34 +18,21 @@ query($login:String!){user(login:$login){
     totalCount
     nodes{stargazerCount languages(first:6,orderBy:{field:SIZE,direction:DESC}){edges{size node{name color}}}}
   }
-  contributionsCollection(includePrivateContributions:true){
+  contributionsCollection{
     totalCommitContributions
     contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}
   }
 }}"""
+
 req = urllib.request.Request(
     "https://api.github.com/graphql",
     data=json.dumps({"query": QUERY, "variables": {"login": USER}}).encode(),
     headers={"Authorization": f"bearer {TOKEN}", "Content-Type": "application/json", "User-Agent": "profile-stats"},
 )
 data = json.load(urllib.request.urlopen(req, timeout=30))
-if "errors" in data:
-    # A repository-scoped GITHUB_TOKEN may not be allowed to read private
-    # contribution totals. Fall back to public contributions so the card
-    # still builds; use a user-owned PAT with read:user as GH_STATS_TOKEN
-    # to include private contributions.
-    QUERY_PUBLIC = QUERY.replace(
-        "contributionsCollection(includePrivateContributions:true)",
-        "contributionsCollection"
-    )
-    req = urllib.request.Request(
-        "https://api.github.com/graphql",
-        data=json.dumps({"query": QUERY_PUBLIC, "variables": {"login": USER}}).encode(),
-        headers={"Authorization": f"bearer {TOKEN}", "Content-Type": "application/json", "User-Agent": "profile-stats"},
-    )
-    data = json.load(urllib.request.urlopen(req, timeout=30))
-    if "errors" in data:
-        sys.exit(json.dumps(data["errors"]))
+if data.get("errors"):
+    sys.exit(json.dumps(data["errors"]))
+
 u = data["data"]["user"]
 repos = u["repositories"]["nodes"]
 stars = sum(r["stargazerCount"] for r in repos)
@@ -50,8 +40,9 @@ cc = u["contributionsCollection"]
 days = [d for w in cc["contributionCalendar"]["weeks"] for d in w["contributionDays"]]
 total = cc["contributionCalendar"]["totalContributions"]
 
-# streaks
-today = datetime.date.today().isoformat()
+# Calculate streaks from the contribution calendar (not from repository
+# commit timestamps), using the runner's Asia/Bangkok timezone.
+today = datetime.datetime.now().date().isoformat()
 counts = [(d["date"], d["contributionCount"]) for d in days if d["date"] <= today]
 longest = cur = 0
 for _, c in counts:
