@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="t d">
+<title id="t">Selected work — orbital project index</title><desc id="d">Five featured projects orbit a central Felix studio mark, inspired by an editorial kinetic portfolio index.</desc>
+<defs><radialGradient id="halo"><stop stop-color="#bae6fd"/><stop offset="1" stop-color="#f8fafc"/></radialGradient><filter id="soft"><feGaussianBlur stdDeviation="16"/></filter></defs>
+<rect width="1200" height="480" fill="#f8fafc"/>
+<circle cx="600" cy="240" r="190" fill="url(#halo)" opacity=".7"/>
+<circle cx="600" cy="240" r="164" fill="none" stroke="#94a3b8" stroke-dasharray="3 9" stroke-width="2"/>
+<circle cx="600" cy="240" r="116" fill="none" stroke="#38bdf8" stroke-width="2" opacity=".65"/>
+<g stroke="#64748b" stroke-width="1.5" opacity=".6"><path d="M600 54 V426 M414 240 H786 M470 110 L730 370 M730 110 L470 370"/></g>
+<g transform="translate(600 240)">
+ <circle r="76" fill="#0f172a"/><circle r="68" fill="#e0f2fe" stroke="#fff" stroke-width="4"/>
+ <text y="-8" text-anchor="middle" font-family="Courier New,monospace" font-size="15" letter-spacing="3" fill="#4338ca">FELIX</text>
+ <text y="19" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="800" fill="#0f172a">STUDIO</text>
+ <circle r="85" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 8"/>
+</g>
+<g font-family="Courier New,monospace" font-weight="700">
+ <g transform="translate(600 240)">
+  <g><rect x="-76" y="-34" width="152" height="68" rx="4" fill="#0f172a" transform="translate(5 6)"/><rect x="-76" y="-34" width="152" height="68" rx="4" fill="#fff" stroke="#0f172a" stroke-width="3"/><rect x="-68" y="-26" width="136" height="8" fill="#bae6fd"/><text y="3" text-anchor="middle" font-size="13" fill="#0f172a">EZ TOEIC</text><text y="21" text-anchor="middle" font-size="9" fill="#4338ca">EDTECH</text><animateTransform attributeName="transform" type="rotate" values="0;360" dur="36s" repeatCount="indefinite"/></g>
+  <g><rect x="-76" y="-34" width="152" height="68" rx="4" fill="#0f172a" transform="translate(5 6)"/><rect x="-76" y="-34" width="152" height="68" rx="4" fill="#fff" stroke="#0f172a" stroke-width="3"/><rect x="-68" y="-26" width="136" height="8" fill="#bbf7d0"/><text y="3" text-anchor="middle" font-size="13" fill="#0f172a">TAM THANH AYO</text><text y="21" text-anchor="middle" font-size="9" fill="#4338ca">DIGITAL TOURISM</text><animateTransform attributeName="transform" type="rotate" values="72;432" dur="36s" repeatCount="indefinite"/></g>
+  <g><rect x="-76" y="-34" width="152" height="68" rx="4" fill="#0f172a" transform="translate(5 6)"/><rect x="-76" y="-34" width="152" height="68" rx="4" fill="#fff" stroke="#0f172a" stroke-width="3"/><rect x="-68" y="-26" width="136" height="8" fill="#fde68a"/><text y="3" text-anchor="middle" font-size="12" fill="#0f172a">AI CONSTRUCTION</text><text y="21" text-anchor="middle" font-size="9" fill="#4338ca">AI / SAAS</text><animateTransform attributeName="transform" type="rotate" values="144;504" dur="36s" repeatCount="indefinite"/></g>
+  <g><rect x="-76" y="-34" width="152" height="68" rx="4" fill="#0f172a" transform="translate(5 6)"/><rect x="-76" y="-34" width="152" height="68" rx="4" fill="#fff" stroke="#0f172a" stroke-width="3"/><rect x="-68" y="-26" width="136" height="8" fill="#ddd6fe"/><text y="3" text-anchor="middle" font-size="13" fill="#0f172a">HOTEL SYSTEMS</text><text y="21" text-anchor="middle" font-size="9" fill="#4338ca">BUSINESS OPS</text><animateTransform attributeName="transform" type="rotate" values="216;576" dur="36s" repeatCount="indefinite"/></g>
+  <g><rect x="-76" y="-34" width="152" height="68" rx="4" fill="#0f172a" transform="translate(5 6)"/><rect x="-76" y="-34" width="152" height="68" rx="4" fill="#fff" stroke="#0f172a" stroke-width="3"/><rect x="-68" y="-26" width="136" height="8" fill="#fecdd3"/><text y="3" text-anchor="middle" font-size="13" fill="#0f172a">3D TICKETING</text><text y="21" text-anchor="middle" font-size="9" fill="#4338ca">EXPERIENCE</text><animateTransform attributeName="transform" type="rotate" values="288;648" dur="36s" repeatCount="indefinite"/></g>
+ </g>
+</g>
+<text x="48" y="54" font-family="Courier New,monospace" font-size="14" letter-spacing="4" fill="#4338ca">SELECTED WORK / 2024—2026</text>
+<text x="1150" y="448" text-anchor="end" font-family="Courier New,monospace" font-size="11" letter-spacing="2" fill="#64748b">ORBIT INDEX · 05 PROJECTS</text>
+</svg>
