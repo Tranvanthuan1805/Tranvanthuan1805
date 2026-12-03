@@ -68,13 +68,13 @@
  <ellipse cx="0" cy="24" rx="30" ry="10" fill="#94a3b8" stroke="#0f172a" stroke-width="3"/>
  <path d="M-5 22 L-2 -5 L5 -5 L8 22 Z" fill="#334155"/>
  <circle cx="1" cy="-7" r="15" fill="#ef4444" stroke="#0f172a" stroke-width="4"/>
- <animateTransform attributeName="transform" type="rotate" values="-8 0 18;8 0 18;-8 0 18" dur="2.8s" repeatCount="indefinite"/>
+ <animateTransform attributeName="transform" type="rotate" values="-8 0 18;8 0 18;-8 0 18" dur="2.8s" additive="sum" repeatCount="indefinite"/>
 </g>
 <g transform="translate(755 438)">
  <ellipse cx="0" cy="24" rx="30" ry="10" fill="#94a3b8" stroke="#0f172a" stroke-width="3"/>
  <path d="M-5 22 L-2 -5 L5 -5 L8 22 Z" fill="#334155"/>
  <circle cx="1" cy="-7" r="15" fill="#ef4444" stroke="#0f172a" stroke-width="4"/>
- <animateTransform attributeName="transform" type="rotate" values="7 0 18;-7 0 18;7 0 18" dur="3.1s" repeatCount="indefinite"/>
+ <animateTransform attributeName="transform" type="rotate" values="7 0 18;-7 0 18;7 0 18" dur="3.1s" additive="sum" repeatCount="indefinite"/>
 </g>
 <g fill="#facc15" stroke="#0f172a" stroke-width="3"><circle cx="535" cy="455" r="10"/><circle cx="575" cy="455" r="10"/><circle cx="615" cy="455" r="10"/><circle cx="655" cy="455" r="10"/></g>
 <rect x="480" y="488" width="210" height="25" fill="#fde68a" stroke="#0f172a" stroke-width="3"/>
