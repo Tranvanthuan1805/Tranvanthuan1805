@@ -84,7 +84,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/work-orbit.svg" width="100%" alt="Selected work as an orbital project index: EZ TOEIC, TAM THANH AYO, AI Construction, Hotel Systems and 3D Ticketing." />
+<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/work-orbit.svg" width="100%" alt="Selected work as a Morph-inspired perspective print wall: EZ Luyện Thi, TAM THANH AYO, AI Construction Management, Hotel and Business Systems, and 3D Ticketing Experience." />
 
 </div>
 
