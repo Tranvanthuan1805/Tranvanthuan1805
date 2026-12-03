@@ -36,6 +36,10 @@
 
 <br/>
 
+<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/loupe-tech.svg" width="100%" alt="Technology stack with a moving magnifying glass and perspective grid." />
+
+<br/>
+
 <img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/tech-gold-miner.svg" width="96%" alt="Inventory: C, C++, Java, Python, JavaScript, TypeScript; HTML, CSS, React, Next.js, Tailwind; Node.js, Express, Supabase, MySQL, MongoDB, Docker, AWS; Git, GitHub, Vercel, Figma, VS Code." />
 
 <br/>
@@ -80,7 +84,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/selected-work-domino.svg" width="100%" alt="Selected work as flipping domino tiles: EZ Luyện Thi, TAM THANH AYO, AI Construction Management, Hotel and Business Systems, 3D Ticketing Experience." />
+<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/work-orbit.svg" width="100%" alt="Selected work as an orbital project index: EZ TOEIC, TAM THANH AYO, AI Construction, Hotel Systems and 3D Ticketing." />
 
 </div>
 
@@ -90,7 +94,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/highlights.svg" width="100%" alt="Highlights: Founder and CEO of DUOTECH TECHNOLOGY; Top 10% FPT Scholarship; Winner FPT WebDesign; 1,000+ Learning Community." />
+<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/highlights-heart.svg" width="100%" alt="Achievement milestones arranged as an animated pixel heart, including DUOTECH founder and FPT scholarship." />
 
 </div>
 
