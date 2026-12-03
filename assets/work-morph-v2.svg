@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="t d" shape-rendering="geometricPrecision">
+<title id="t">Selected Work — Morph perspective print wall</title>
+<desc id="d">Five framed project prints hang along one receding perspective line, with warm canvas stretcher edges, a pale gallery wall and a staggered installation motion. Projects: EZ Luyện Thi, TAM THANH AYO, AI Construction Management, Hotel and Business Systems, 3D Ticketing Experience.</desc>
+<defs>
+ <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fbfdff"/><stop offset=".72" stop-color="#f1f5f9"/><stop offset="1" stop-color="#e2e8f0"/></linearGradient>
+ <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e2e8f0"/><stop offset="1" stop-color="#cbd5e1"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="170%" height="180%"><feGaussianBlur stdDeviation="8"/></filter>
+ <pattern id="paper" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 12L12 0" stroke="#0f172a" stroke-opacity=".025"/></pattern>
+</defs>
+<rect width="1200" height="520" fill="url(#wall)"/>
+<text x="48" y="48" font-family="Courier New,monospace" font-size="14" letter-spacing="4" fill="#4338ca">SELECTED WORK / 2024—2026</text>
+<text x="1152" y="48" text-anchor="end" font-family="Courier New,monospace" font-size="11" letter-spacing="2" fill="#64748b">MORPH / THE PRINT HANG</text>
+<!-- gallery floor and perspective seam -->
+<path d="M0 420 L1200 320 L1200 520 L0 520Z" fill="url(#floor)" opacity=".58"/>
+<path d="M0 420 L1200 320" stroke="#94a3b8" stroke-width="2" opacity=".45"/>
+<g stroke="#94a3b8" stroke-width="1" opacity=".23">
+ <path d="M600 420L40 520 M600 420L220 520 M600 420L400 520 M600 420L800 520 M600 420L1000 520 M600 420L1180 520"/>
+ <path d="M0 452L1200 364 M0 480L1200 393 M0 506L1200 423"/>
+</g>
+<!-- hanging prints: same rigid portrait format, receding toward the horizon -->
+<g>
+ <g transform="translate(-68 148) rotate(-28) scale(1.42)" opacity="1">
+  <animateTransform attributeName="transform" type="translate" values="0 460;0 0" dur="1.35s" begin=".05s" fill="freeze" additive="sum"/>
+  <rect x="9" y="14" width="244" height="310" fill="#0f172a" opacity=".18" filter="url(#shadow)"/>
+  <rect x="0" y="0" width="244" height="310" fill="#d6c8a8" stroke="#0f172a" stroke-width="3"/>
+  <path d="M0 0H244V12H0Z" fill="#fef3c7"/><path d="M232 12H244V310H232Z" fill="#b8a98a"/>
+  <rect x="12" y="12" width="220" height="286" fill="#fffdf5" stroke="#0f172a" stroke-width="2"/>
+  <rect x="12" y="12" width="220" height="150" fill="#bae6fd"/><circle cx="178" cy="52" r="22" fill="#fde68a"/>
+  <path d="M12 132L70 82L120 132L164 96L232 145V162H12Z" fill="#38bdf8"/>
+  <rect x="28" y="184" width="36" height="36" fill="#e0f2fe" stroke="#0f172a" stroke-width="2"/><text x="46" y="208" text-anchor="middle" font-family="Courier New,monospace" font-size="13" font-weight="bold" fill="#0f172a">EZ</text>
+  <text x="28" y="250" font-family="Arial,sans-serif" font-size="21" font-weight="800" fill="#0f172a">EZ Luyện Thi</text>
+  <text x="28" y="273" font-family="Courier New,monospace" font-size="10" letter-spacing="2" fill="#4338ca">EDTECH / 01</text>
+ </g>
+ <g transform="translate(180 118) rotate(-23) scale(1.02)">
+  <animateTransform attributeName="transform" type="translate" values="0 462;0 0" dur="1.35s" begin=".22s" fill="freeze" additive="sum"/>
+  <rect x="8" y="12" width="230" height="292" fill="#0f172a" opacity=".16" filter="url(#shadow)"/>
+  <rect width="230" height="292" fill="#d6c8a8" stroke="#0f172a" stroke-width="3"/><path d="M0 0H230V11H0Z" fill="#fef3c7"/><path d="M219 11H230V292H219Z" fill="#b8a98a"/>
+  <rect x="11" y="11" width="208" height="270" fill="#fffdf5" stroke="#0f172a" stroke-width="2"/>
+  <rect x="11" y="11" width="208" height="135" fill="#bbf7d0"/>
+  <path d="M11 115Q62 68 115 115T219 115V146H11Z" fill="#86efac"/><path d="M11 132Q90 90 160 132T219 128V146H11Z" fill="#15803d" opacity=".8"/>
+  <text x="28" y="187" font-family="Arial,sans-serif" font-size="20" font-weight="800" fill="#0f172a">TAM THANH AYO</text>
+  <text x="28" y="210" font-family="Courier New,monospace" font-size="10" letter-spacing="2" fill="#4338ca">DIGITAL TOURISM / 02</text>
+  <text x="28" y="250" font-family="Arial,sans-serif" font-size="12" fill="#475569">Local transformation</text>
+ </g>
+ <g transform="translate(420 91) rotate(-17) scale(.76)">
+  <animateTransform attributeName="transform" type="translate" values="0 459;0 0" dur="1.35s" begin=".39s" fill="freeze" additive="sum"/>
+  <rect x="8" y="12" width="230" height="292" fill="#0f172a" opacity=".15" filter="url(#shadow)"/>
+  <rect width="230" height="292" fill="#d6c8a8" stroke="#0f172a" stroke-width="3"/><path d="M0 0H230V11H0Z" fill="#fef3c7"/><path d="M219 11H230V292H219Z" fill="#b8a98a"/>
+  <rect x="11" y="11" width="208" height="270" fill="#fffdf5" stroke="#0f172a" stroke-width="2"/>
+  <rect x="11" y="11" width="208" height="135" fill="#ddd6fe"/>
+  <path d="M11 124L55 70L90 104L145 42L219 122V146H11Z" fill="#8b5cf6"/>
+  <rect x="28" y="172" width="38" height="38" fill="#ede9fe" stroke="#0f172a" stroke-width="2"/><text x="47" y="198" text-anchor="middle" font-family="Courier New,monospace" font-size="17" font-weight="bold" fill="#0f172a">AI</text>
+  <text x="28" y="236" font-family="Arial,sans-serif" font-size="18" font-weight="800" fill="#0f172a">AI Construction</text>
+  <text x="28" y="258" font-family="Arial,sans-serif" font-size="18" font-weight="800" fill="#0f172a">Management</text>
+  <text x="28" y="275" font-family="Courier New,monospace" font-size="9" letter-spacing="2" fill="#4338ca">AI / SAAS / 03</text>
+ </g>
+ <g transform="translate(630 68) rotate(-11) scale(.56)">
+  <animateTransform attributeName="transform" type="translate" values="0 442;0 0" dur="1.35s" begin=".56s" fill="freeze" additive="sum"/>
+  <rect x="8" y="12" width="230" height="292" fill="#0f172a" opacity=".14" filter="url(#shadow)"/>
+  <rect width="230" height="292" fill="#d6c8a8" stroke="#0f172a" stroke-width="3"/><path d="M0 0H230V11H0Z" fill="#fef3c7"/><path d="M219 11H230V292H219Z" fill="#b8a98a"/>
+  <rect x="11" y="11" width="208" height="270" fill="#fffdf5" stroke="#0f172a" stroke-width="2"/>
+  <rect x="11" y="11" width="208" height="135" fill="#fde68a"/>
+  <rect x="34" y="36" width="164" height="80" rx="3" fill="#fff7ed" stroke="#0f172a" stroke-width="3"/><rect x="46" y="49" width="140" height="10" fill="#fbbf24"/><rect x="46" y="70" width="92" height="6" fill="#94a3b8"/><rect x="46" y="84" width="122" height="6" fill="#cbd5e1"/>
+  <text x="28" y="190" font-family="Arial,sans-serif" font-size="19" font-weight="800" fill="#0f172a">Hotel &amp; Business</text>
+  <text x="28" y="214" font-family="Arial,sans-serif" font-size="19" font-weight="800" fill="#0f172a">Systems</text>
+  <text x="28" y="254" font-family="Courier New,monospace" font-size="10" letter-spacing="2" fill="#4338ca">OPERATIONS / 04</text>
+ </g>
+ <g transform="translate(820 50) rotate(-6) scale(.40)">
+  <animateTransform attributeName="transform" type="translate" values="0 410;0 0" dur="1.35s" begin=".73s" fill="freeze" additive="sum"/>
+  <rect x="8" y="12" width="230" height="292" fill="#0f172a" opacity=".13" filter="url(#shadow)"/>
+  <rect width="230" height="292" fill="#d6c8a8" stroke="#0f172a" stroke-width="3"/><path d="M0 0H230V11H0Z" fill="#fef3c7"/><path d="M219 11H230V292H219Z" fill="#b8a98a"/>
+  <rect x="11" y="11" width="208" height="270" fill="#fffdf5" stroke="#0f172a" stroke-width="2"/>
+  <rect x="11" y="11" width="208" height="135" fill="#fecaca"/>
+  <path d="M30 115L68 50L105 115L145 38L200 115Z" fill="#fb7185"/><circle cx="115" cy="78" r="20" fill="#fff1f2"/>
+  <text x="28" y="190" font-family="Arial,sans-serif" font-size="20" font-weight="800" fill="#0f172a">3D Ticketing</text>
+  <text x="28" y="214" font-family="Arial,sans-serif" font-size="20" font-weight="800" fill="#0f172a">Experience</text>
+  <text x="28" y="254" font-family="Courier New,monospace" font-size="10" letter-spacing="2" fill="#4338ca">LIVE / 05</text>
+ </g>
+</g>
+<text x="48" y="486" font-family="Courier New,monospace" font-size="11" letter-spacing="2" fill="#64748b">FIVE PROJECTS · ONE CONTINUOUS LINE · EST. 2026</text>
+<text x="1152" y="486" text-anchor="end" font-family="Courier New,monospace" font-size="11" letter-spacing="2" fill="#64748b">SCROLL TO EXPLORE ↓</text>
+</svg>
