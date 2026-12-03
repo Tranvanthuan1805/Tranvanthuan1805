@@ -107,6 +107,8 @@ for i, (k, v, c) in enumerate(cells):
     b += (f'<text x="{x+188}" y="{12+70}" text-anchor="middle" font-size="44" fill="{NAVY}">{v:,}</text>'
           f'<text x="{x+188}" y="{12+108}" text-anchor="middle" font-size="14" letter-spacing="2" fill="#4338ca">{k}</text>')
 open(f"{OUT}/streak-card.svg", "w", encoding="utf-8").write(svg(1200, 162, b, "Contribution streak"))
+# Publish a versioned filename to bypass GitHub README image-proxy caching.
+open(f"{OUT}/streak-card-v2.svg", "w", encoding="utf-8").write(svg(1200, 162, b, "Contribution streak"))
 
 # activity: last 26 weeks, weekly totals
 weeks = cc["contributionCalendar"]["weeks"][-26:]
