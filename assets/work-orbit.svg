@@ -20,7 +20,7 @@
 <!-- hanging prints: same rigid portrait format, receding toward the horizon -->
 <g>
  <g transform="translate(-68 148) rotate(-28) scale(1.42)" opacity="1">
-  <animateTransform attributeName="transform" type="translate" values="-68 610;-68 148" dur="1.35s" begin=".05s" fill="freeze" additive="sum"/>
+  <animateTransform attributeName="transform" type="translate" values="0 460;0 0" dur="1.35s" begin=".05s" fill="freeze" additive="sum"/>
   <rect x="9" y="14" width="244" height="310" fill="#0f172a" opacity=".18" filter="url(#shadow)"/>
   <rect x="0" y="0" width="244" height="310" fill="#d6c8a8" stroke="#0f172a" stroke-width="3"/>
   <path d="M0 0H244V12H0Z" fill="#fef3c7"/><path d="M232 12H244V310H232Z" fill="#b8a98a"/>
@@ -32,7 +32,7 @@
   <text x="28" y="273" font-family="Courier New,monospace" font-size="10" letter-spacing="2" fill="#4338ca">EDTECH / 01</text>
  </g>
  <g transform="translate(180 118) rotate(-23) scale(1.02)">
-  <animateTransform attributeName="transform" type="translate" values="180 580;180 118" dur="1.35s" begin=".22s" fill="freeze" additive="sum"/>
+  <animateTransform attributeName="transform" type="translate" values="0 462;0 0" dur="1.35s" begin=".22s" fill="freeze" additive="sum"/>
   <rect x="8" y="12" width="230" height="292" fill="#0f172a" opacity=".16" filter="url(#shadow)"/>
   <rect width="230" height="292" fill="#d6c8a8" stroke="#0f172a" stroke-width="3"/><path d="M0 0H230V11H0Z" fill="#fef3c7"/><path d="M219 11H230V292H219Z" fill="#b8a98a"/>
   <rect x="11" y="11" width="208" height="270" fill="#fffdf5" stroke="#0f172a" stroke-width="2"/>
@@ -43,7 +43,7 @@
   <text x="28" y="250" font-family="Arial,sans-serif" font-size="12" fill="#475569">Local transformation</text>
  </g>
  <g transform="translate(420 91) rotate(-17) scale(.76)">
-  <animateTransform attributeName="transform" type="translate" values="420 550;420 91" dur="1.35s" begin=".39s" fill="freeze" additive="sum"/>
+  <animateTransform attributeName="transform" type="translate" values="0 459;0 0" dur="1.35s" begin=".39s" fill="freeze" additive="sum"/>
   <rect x="8" y="12" width="230" height="292" fill="#0f172a" opacity=".15" filter="url(#shadow)"/>
   <rect width="230" height="292" fill="#d6c8a8" stroke="#0f172a" stroke-width="3"/><path d="M0 0H230V11H0Z" fill="#fef3c7"/><path d="M219 11H230V292H219Z" fill="#b8a98a"/>
   <rect x="11" y="11" width="208" height="270" fill="#fffdf5" stroke="#0f172a" stroke-width="2"/>
@@ -55,7 +55,7 @@
   <text x="28" y="275" font-family="Courier New,monospace" font-size="9" letter-spacing="2" fill="#4338ca">AI / SAAS / 03</text>
  </g>
  <g transform="translate(630 68) rotate(-11) scale(.56)">
-  <animateTransform attributeName="transform" type="translate" values="630 510;630 68" dur="1.35s" begin=".56s" fill="freeze" additive="sum"/>
+  <animateTransform attributeName="transform" type="translate" values="0 442;0 0" dur="1.35s" begin=".56s" fill="freeze" additive="sum"/>
   <rect x="8" y="12" width="230" height="292" fill="#0f172a" opacity=".14" filter="url(#shadow)"/>
   <rect width="230" height="292" fill="#d6c8a8" stroke="#0f172a" stroke-width="3"/><path d="M0 0H230V11H0Z" fill="#fef3c7"/><path d="M219 11H230V292H219Z" fill="#b8a98a"/>
   <rect x="11" y="11" width="208" height="270" fill="#fffdf5" stroke="#0f172a" stroke-width="2"/>
@@ -66,7 +66,7 @@
   <text x="28" y="254" font-family="Courier New,monospace" font-size="10" letter-spacing="2" fill="#4338ca">OPERATIONS / 04</text>
  </g>
  <g transform="translate(820 50) rotate(-6) scale(.40)">
-  <animateTransform attributeName="transform" type="translate" values="820 460;820 50" dur="1.35s" begin=".73s" fill="freeze" additive="sum"/>
+  <animateTransform attributeName="transform" type="translate" values="0 410;0 0" dur="1.35s" begin=".73s" fill="freeze" additive="sum"/>
   <rect x="8" y="12" width="230" height="292" fill="#0f172a" opacity=".13" filter="url(#shadow)"/>
   <rect width="230" height="292" fill="#d6c8a8" stroke="#0f172a" stroke-width="3"/><path d="M0 0H230V11H0Z" fill="#fef3c7"/><path d="M219 11H230V292H219Z" fill="#b8a98a"/>
   <rect x="11" y="11" width="208" height="270" fill="#fffdf5" stroke="#0f172a" stroke-width="2"/>
