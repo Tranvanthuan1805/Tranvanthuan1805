@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc" shape-rendering="crispEdges">
+<title id="title">Felix — Arcade Portfolio</title>
+<desc id="desc">A custom pixel-art arcade cabinet portfolio for Tran Van Thuan (Felix), Founder and CEO of DUOTECH TECHNOLOGY and Software Engineering student at FPT University.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#dff4ff"/><stop offset="1" stop-color="#f8fbff"/></linearGradient>
+  <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#7dd3fc"/><stop offset="1" stop-color="#bae6fd"/></linearGradient>
+  <pattern id="scan" width="4" height="5" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#0f172a" opacity=".12"/></pattern>
+  <filter id="shadow" x="-20%" y="-20%" width="150%" height="160%"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<rect width="1200" height="620" fill="url(#bg)"/>
+<g fill="#fff" opacity=".9">
+ <rect x="74" y="72" width="12" height="12"/><rect x="86" y="72" width="12" height="12"/><rect x="98" y="72" width="12" height="12"/><rect x="62" y="84" width="12" height="12"/><rect x="74" y="84" width="12" height="12"/><rect x="86" y="84" width="12" height="12"/><rect x="98" y="84" width="12" height="12"/><rect x="110" y="84" width="12" height="12"/>
+ <rect x="1050" y="120" width="12" height="12"/><rect x="1062" y="120" width="12" height="12"/><rect x="1074" y="120" width="12" height="12"/><rect x="1038" y="132" width="12" height="12"/><rect x="1050" y="132" width="12" height="12"/><rect x="1062" y="132" width="12" height="12"/><rect x="1074" y="132" width="12" height="12"/><rect x="1086" y="132" width="12" height="12"/>
+</g>
+<g font-family="Courier New,monospace" font-weight="700">
+ <text x="76" y="190" font-size="17" letter-spacing="4" fill="#4338ca">PLAYER ONE</text>
+ <text x="76" y="230" font-size="30" fill="#0f172a">FELIX</text>
+ <rect x="76" y="248" width="180" height="4" fill="#38bdf8"/>
+ <text x="76" y="290" font-size="15" fill="#334155">FOUNDER &amp; CEO</text>
+ <text x="76" y="316" font-size="15" fill="#334155">DUOTECH TECHNOLOGY</text>
+ <text x="76" y="370" font-size="13" fill="#64748b">BUILDING DIGITAL</text>
+ <text x="76" y="390" font-size="13" fill="#64748b">PRODUCTS WITH</text>
+ <text x="76" y="410" font-size="13" fill="#64748b">PURPOSE.</text>
+ <text x="930" y="190" font-size="17" letter-spacing="3" fill="#4338ca">PLAYER STATUS</text>
+ <rect x="930" y="210" width="194" height="42" fill="#fff" stroke="#0f172a" stroke-width="3"/>
+ <circle cx="950" cy="231" r="6" fill="#22c55e"/><text x="968" y="236" font-size="13" fill="#0f172a">ONLINE / BUILDING</text>
+ <text x="930" y="292" font-size="13" fill="#64748b">MAIN QUEST</text>
+ <text x="930" y="316" font-size="17" fill="#0f172a">SOFTWARE</text>
+ <text x="930" y="338" font-size="17" fill="#0f172a">ENGINEERING</text>
+ <text x="930" y="382" font-size="13" fill="#64748b">CURRENT BASE</text>
+ <text x="930" y="406" font-size="15" fill="#0f172a">FPT UNIVERSITY</text>
+</g>
+<ellipse cx="600" cy="565" rx="300" ry="24" fill="#0f172a" opacity=".16" filter="url(#shadow)"/>
+<!-- cabinet body -->
+<path d="M365 78 L835 78 L890 520 L310 520 Z" fill="#0f172a"/>
+<path d="M350 62 L820 62 L875 504 L295 504 Z" fill="#1e293b" stroke="#0f172a" stroke-width="8"/>
+<path d="M370 78 L800 78 L845 478 L325 478 Z" fill="#f8fafc" stroke="#64748b" stroke-width="5"/>
+<path d="M380 88 L790 88 L830 430 L340 430 Z" fill="#0f172a" stroke="#0f172a" stroke-width="8"/>
+<!-- marquee -->
+<rect x="405" y="100" width="360" height="58" fill="#fde68a" stroke="#0f172a" stroke-width="5"/>
+<text x="585" y="139" text-anchor="middle" font-size="25" letter-spacing="5" fill="#0f172a">FELIX ARCADE</text>
+<!-- CRT -->
+<rect x="365" y="174" width="430" height="235" rx="8" fill="#0f172a" stroke="#0f172a" stroke-width="12"/>
+<rect x="378" y="187" width="404" height="209" fill="url(#screen)" stroke="#94a3b8" stroke-width="4"/>
+<g clip-path="url(#screenClip)">
+ <defs><clipPath id="screenClip"><rect x="378" y="187" width="404" height="209"/></clipPath></defs>
+ <rect x="378" y="187" width="404" height="209" fill="url(#screen)"/>
+ <g fill="#fff" opacity=".95">
+  <g><rect x="412" y="218" width="16" height="8"/><rect x="428" y="210" width="32" height="8"/><rect x="460" y="218" width="16" height="8"/><rect x="428" y="226" width="32" height="8"/><animateTransform attributeName="transform" type="translate" values="-35 0;45 0;-35 0" dur="18s" repeatCount="indefinite"/></g>
+  <g><rect x="680" y="238" width="12" height="8"/><rect x="692" y="230" width="28" height="8"/><rect x="720" y="238" width="12" height="8"/><rect x="692" y="246" width="28" height="8"/><animateTransform attributeName="transform" type="translate" values="25 0;-35 0;25 0" dur="22s" repeatCount="indefinite"/></g>
+ </g>
+ <path d="M378 340 L460 300 L515 326 L575 278 L635 322 L700 292 L782 340 L782 396 L378 396 Z" fill="#38bdf8"/>
+ <path d="M378 355 L455 332 L515 350 L580 318 L650 348 L720 326 L782 354 L782 396 L378 396 Z" fill="#2563eb"/>
+ <path d="M378 372 L782 372 L782 396 L378 396 Z" fill="#166534"/>
+ <g fill="#22c55e"><rect x="410" y="354" width="10" height="18"/><rect x="420" y="346" width="10" height="26"/><rect x="710" y="350" width="10" height="22"/><rect x="720" y="342" width="10" height="30"/></g>
+ <g transform="translate(0 0)">
+  <text x="580" y="270" text-anchor="middle" font-size="48" letter-spacing="3" fill="#fff" stroke="#0f172a" stroke-width="7" paint-order="stroke">FELIX</text>
+  <text x="580" y="270" text-anchor="middle" font-size="48" letter-spacing="3" fill="#fef3c7">FELIX</text>
+  <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 3;0 0" dur="3.2s" repeatCount="indefinite"/>
+ </g>
+ <rect x="378" y="187" width="404" height="209" fill="url(#scan)"/>
+</g>
+<!-- bezel screws -->
+<g fill="#cbd5e1" stroke="#0f172a" stroke-width="2"><circle cx="390" cy="199" r="4"/><circle cx="770" cy="199" r="4"/><circle cx="390" cy="384" r="4"/><circle cx="770" cy="384" r="4"/></g>
+<!-- control deck -->
+<path d="M350 422 L810 422 L840 475 L320 475 Z" fill="#cbd5e1" stroke="#0f172a" stroke-width="5"/>
+<g transform="translate(445 438)">
+ <ellipse cx="0" cy="24" rx="30" ry="10" fill="#94a3b8" stroke="#0f172a" stroke-width="3"/>
+ <path d="M-5 22 L-2 -5 L5 -5 L8 22 Z" fill="#334155"/>
+ <circle cx="1" cy="-7" r="15" fill="#ef4444" stroke="#0f172a" stroke-width="4"/>
+ <animateTransform attributeName="transform" type="rotate" values="-8 0 18;8 0 18;-8 0 18" dur="2.8s" repeatCount="indefinite"/>
+</g>
+<g transform="translate(755 438)">
+ <ellipse cx="0" cy="24" rx="30" ry="10" fill="#94a3b8" stroke="#0f172a" stroke-width="3"/>
+ <path d="M-5 22 L-2 -5 L5 -5 L8 22 Z" fill="#334155"/>
+ <circle cx="1" cy="-7" r="15" fill="#ef4444" stroke="#0f172a" stroke-width="4"/>
+ <animateTransform attributeName="transform" type="rotate" values="7 0 18;-7 0 18;7 0 18" dur="3.1s" repeatCount="indefinite"/>
+</g>
+<g fill="#facc15" stroke="#0f172a" stroke-width="3"><circle cx="535" cy="455" r="10"/><circle cx="575" cy="455" r="10"/><circle cx="615" cy="455" r="10"/><circle cx="655" cy="455" r="10"/></g>
+<rect x="480" y="488" width="210" height="25" fill="#fde68a" stroke="#0f172a" stroke-width="3"/>
+<text x="585" y="505" text-anchor="middle" font-family="Courier New,monospace" font-size="12" font-weight="700" letter-spacing="2" fill="#0f172a">PRESS START</text>
+<g font-family="Courier New,monospace" font-size="13" font-weight="700" fill="#0f172a">
+ <text x="390" y="552">[ 01 ] BUILD</text><text x="540" y="552">[ 02 ] SHIP</text><text x="680" y="552">[ 03 ] REPEAT</text>
+</g>
+<text x="600" y="592" text-anchor="middle" font-family="Courier New,monospace" font-size="12" letter-spacing="3" fill="#64748b">A PORTFOLIO BY TRAN VAN THUAN · EST. 2026</text>
+</svg>
