@@ -105,7 +105,7 @@
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/output/streak-card-v2.svg" width="96%" alt="Contribution totals and streaks" />
+<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/output/streak-card-v2.svg?v=20261203-1205" width="96%" alt="Contribution totals and streaks" />
 
 <br/>
 
