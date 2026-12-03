@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/hero.svg" width="100%" alt="Pixel-art banner: Felix, Founder and CEO of DUOTECH TECHNOLOGY, coding at a desk in a retro platformer world" />
+<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/arcade-cabinet.svg" width="100%" alt="Pixel-art banner: Felix, Founder and CEO of DUOTECH TECHNOLOGY, coding at a desk in a retro platformer world" />
 
 <a href="https://readme-typing-svg.demolab.com">
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&pause=1000&color=0369A1&center=true&vCenter=true&width=900&height=40&lines=%24+building+digital+products+with+purpose;%24+fullstack+%7C+AI+applications+%7C+product;%24+founder+%40+DUOTECH+TECHNOLOGY" alt="Typing animation" />
