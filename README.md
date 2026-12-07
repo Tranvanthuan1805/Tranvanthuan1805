@@ -2,25 +2,6 @@
 
 <img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/ai-office-hero.svg" width="100%" alt="Felix AI Office: Felix (Trần Văn Thuần), Founder and CEO of DUOTECH TECHNOLOGY, at the central desk of a night-time AI office with four AI agents (dev, business analysis, design, growth) connected to an AI core. Status: online and building. Main quest: software engineering. Base: FPT University, Đà Nẵng." />
 
-<br/>
-
-<a href="mailto:tranvanthuan.forwork@gmail.com"><img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/btn-ai-email.svg" alt="Email" /></a>
-<a href="https://www.youtube.com/@Tran_Van_Thuan"><img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/btn-ai-youtube.svg" alt="YouTube" /></a>
-<a href="https://www.facebook.com/tran.van.thuan.499718"><img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/btn-ai-facebook.svg" alt="Facebook" /></a>
-<a href="https://github.com/Tranvanthuan1805"><img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/btn-ai-github.svg" alt="GitHub" /></a>
-
-<br/><br/>
-
-<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/ai-status-board.svg" width="100%" alt="Status: open to internship. Role: Founder and CEO. Building VITEC. Focus: fullstack and AI." />
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Tranvanthuan1805&style=for-the-badge&color=7C3AED&label=OFFICE+VISITORS" alt="Profile views" />
-
-<br/><br/>
-
-<a href="https://github.com/Tranvanthuan1805/fullstack-ai-prompts"><img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/ai-featured-repo.svg" alt="Featured repo: Fullstack AI Prompts (Claude and Gemini)" /></a>
-
 </div>
 
 <img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/divider-pixel.svg" width="100%" alt="" />
