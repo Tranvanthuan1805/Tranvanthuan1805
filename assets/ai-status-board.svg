@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="78" viewBox="0 0 960 78" role="img" aria-label="Status: open to internship. Role: Founder and CEO. Building VITEC. Focus: fullstack and AI.">
+<style>.d{animation:d 1.8s ease-in-out infinite}@keyframes d{50%{opacity:.35}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="b" x1="0" x2="1"><stop stop-color="#f5f3ff"/><stop offset="1" stop-color="#fdf2f8"/></linearGradient></defs>
+<rect x="1" y="1" width="958" height="76" rx="20" fill="url(#b)" stroke="#e0e7ff" stroke-width="1.5"/>
+<g>
+ <rect x="12" y="12" width="228" height="52" rx="14" fill="#ffffff" stroke="#eef0fb"/>
+ <circle cx="38" cy="38" r="12" fill="#dcfce7"/><circle class="d" style="animation-delay:0.0s" cx="38" cy="38" r="4.5" fill="#16a34a"/>
+ <text x="60" y="33" font-family="Courier New,monospace" font-size="10" font-weight="bold" letter-spacing="2" fill="#94a3b8">STATUS</text>
+ <text x="60" y="51" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="800" fill="#1e1b4b">Open to internship</text>
+</g><g>
+ <rect x="248" y="12" width="228" height="52" rx="14" fill="#ffffff" stroke="#eef0fb"/>
+ <circle cx="274" cy="38" r="12" fill="#e0e7ff"/><circle class="d" style="animation-delay:0.3s" cx="274" cy="38" r="4.5" fill="#4f46e5"/>
+ <text x="296" y="33" font-family="Courier New,monospace" font-size="10" font-weight="bold" letter-spacing="2" fill="#94a3b8">ROLE</text>
+ <text x="296" y="51" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="800" fill="#1e1b4b">Founder &amp; CEO</text>
+</g><g>
+ <rect x="484" y="12" width="228" height="52" rx="14" fill="#ffffff" stroke="#eef0fb"/>
+ <circle cx="510" cy="38" r="12" fill="#fce7f3"/><circle class="d" style="animation-delay:0.6s" cx="510" cy="38" r="4.5" fill="#db2777"/>
+ <text x="532" y="33" font-family="Courier New,monospace" font-size="10" font-weight="bold" letter-spacing="2" fill="#94a3b8">BUILDING</text>
+ <text x="532" y="51" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="800" fill="#1e1b4b">VITEC</text>
+</g><g>
+ <rect x="720" y="12" width="228" height="52" rx="14" fill="#ffffff" stroke="#eef0fb"/>
+ <circle cx="746" cy="38" r="12" fill="#ccfbf1"/><circle class="d" style="animation-delay:0.8999999999999999s" cx="746" cy="38" r="4.5" fill="#0d9488"/>
+ <text x="768" y="33" font-family="Courier New,monospace" font-size="10" font-weight="bold" letter-spacing="2" fill="#94a3b8">FOCUS</text>
+ <text x="768" y="51" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="800" fill="#1e1b4b">Fullstack · AI</text>
+</g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="188" height="54" viewBox="0 0 188 54" role="img" aria-label="Facebook">
+<style>.sh{animation:sh 4.5s ease-in-out infinite}@keyframes sh{0%,65%{transform:translateX(-70px)}100%{transform:translateX(250px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="s" x1="0" x2="1"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".7"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="f" x="-10%" y="-20%" width="120%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#2563eb" flood-opacity=".22"/></filter>
+<clipPath id="c"><rect x="4" y="4" width="180" height="44" rx="14"/></clipPath></defs>
+<rect x="4" y="4" width="180" height="44" rx="14" fill="#ffffff" stroke="#dbeafe" stroke-width="1.5" filter="url(#f)"/>
+<g clip-path="url(#c)"><rect class="sh" x="0" y="0" width="50" height="54" fill="url(#s)" transform="skewX(-20)"/></g>
+<circle cx="30" cy="26" r="15" fill="#dbeafe"/>
+<g transform="translate(30 26)"><circle cx="-2.5" cy="-2.5" r="3.2" fill="none" stroke="#2563eb" stroke-width="1.8"/><path d="M-8 7a5.5 5.5 0 0 1 11 0" stroke="#2563eb" stroke-width="1.8" fill="none"/><circle cx="5" cy="-3" r="2.4" fill="none" stroke="#2563eb" stroke-width="1.6"/><path d="M3 3.5a4.5 4.5 0 0 1 6.5 3" stroke="#2563eb" stroke-width="1.6" fill="none"/></g>
+<text x="55" y="31" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="800" fill="#1e1b4b">Facebook</text>
+<text x="166" y="31" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="800" fill="#2563eb">→</text>
+</svg>
