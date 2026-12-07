@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-labelledby="t d">
+<title id="t">AI workflow automation with n8n — featured project</title>
+<desc id="d">Illustration of an n8n workflow: a webhook receives a new lead, an AI agent classifies it, a switch routes it to Google Sheets, Telegram and Gmail. Role: workflow design, AI integration, business analysis.</desc>
+<style>
+.flow{animation:flow 8s infinite}
+@keyframes flow{0%{stroke-dashoffset:100;opacity:1}8%{stroke-dashoffset:0;opacity:1}80%{stroke-dashoffset:0;opacity:1}90%,100%{stroke-dashoffset:0;opacity:0}}
+.glow{opacity:0;animation:glow 8s infinite}
+@keyframes glow{0%{opacity:0}3%{opacity:1}12%{opacity:.0}100%{opacity:0}}
+.ok{opacity:0;animation:ok 8s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes ok{0%,4%{opacity:0;transform:scale(.3)}8%{opacity:1;transform:scale(1.15)}11%{transform:scale(1)}82%{opacity:1}90%,100%{opacity:0}}
+.toast{opacity:0;animation:toast 8s infinite}
+@keyframes toast{0%,46%{opacity:0;transform:translateY(16px)}52%,82%{opacity:1;transform:none}90%,100%{opacity:0;transform:translateY(16px)}}
+.live{animation:pulse 1.6s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%{transform:scale(1);opacity:.7}100%{transform:scale(3);opacity:0}}
+.f1{animation:bob 4s ease-in-out infinite}.f2{animation:bob 4.6s ease-in-out .8s infinite}.f3{animation:bob 5s ease-in-out 1.6s infinite}
+@keyframes bob{50%{transform:translateY(-9px)}}
+.in{opacity:0;animation:rise .7s ease-out forwards}
+.i1{animation-delay:.1s}.i2{animation-delay:.25s}.i3{animation-delay:.4s}.i4{animation-delay:.55s}.i5{animation-delay:.7s}.i6{animation-delay:.85s}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.star{animation:tw 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes tw{50%{transform:scale(.55) rotate(40deg);opacity:.5}}
+.spin{animation:spin 3s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes spin{to{transform:rotate(360deg)}}
+</style>
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#fbfdff"/><stop offset="1" stop-color="#eef3fb"/></linearGradient>
+ <linearGradient id="t1" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#ea4b71"/><stop offset="1" stop-color="#f97316"/></linearGradient>
+ <linearGradient id="t2" x1="0" x2="1"><stop stop-color="#6366f1"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+ <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#cbd5e1" opacity=".5"/></pattern>
+ <pattern id="cdots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#3a3d4f"/></pattern>
+ <clipPath id="scr"><rect x="540" y="112" width="640" height="354" rx="4"/></clipPath>
+ <filter id="sd" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#ea4b71" flood-opacity=".2"/></filter>
+ <filter id="sd2" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#0f172a" flood-opacity=".18"/></filter>
+</defs>
+<rect width="1200" height="540" fill="url(#bg)"/><rect width="1200" height="540" fill="url(#dots)"/>
+
+<text x="40" y="42" font-family="Courier New,monospace" font-size="14" letter-spacing="4" fill="#4338ca">FEATURED PROJECT / 02</text>
+<g transform="translate(1160 37)"><circle class="live" r="5" fill="#22c55e"/><circle r="5" fill="#22c55e"/>
+<text x="-14" y="5" text-anchor="end" font-family="Courier New,monospace" font-size="12" letter-spacing="2" fill="#15803d" font-weight="bold">WORKFLOWS RUNNING 24/7</text></g>
+<path d="M40 62H1160" stroke="#cbd5e1"/>
+
+<g class="in i1"><rect x="40" y="92" width="190" height="26" rx="13" fill="#ffe4e6"/><text x="135" y="110" text-anchor="middle" font-family="Courier New,monospace" font-size="11" font-weight="bold" letter-spacing="1.5" fill="#9f1239">AUTOMATION · AI AGENT</text>
+<rect x="238" y="92" width="120" height="26" rx="13" fill="#e0e7ff"/><text x="298" y="110" text-anchor="middle" font-family="Courier New,monospace" font-size="11" font-weight="bold" letter-spacing="1.5" fill="#3730a3">POWERED BY N8N</text></g>
+<g class="in i2"><text x="38" y="166" font-family="Arial,Helvetica,sans-serif" font-size="40" font-weight="900" letter-spacing="-1.2"><tspan fill="url(#t1)">AI Workflow</tspan><tspan fill="url(#t2)"> Automation</tspan></text></g>
+<g class="in i3" font-family="Arial,Helvetica,sans-serif" fill="#334155">
+<text x="40" y="202" font-size="19" font-weight="700" fill="#0f172a">Let the workflows do the busywork.</text>
+<text x="40" y="232" font-size="14.5">n8n workflows that connect forms, email, spreadsheets, chat apps</text>
+<text x="40" y="253" font-size="14.5">and AI models: capturing leads, classifying requests, replying and</text>
+<text x="40" y="274" font-size="14.5">reporting automatically, so teams focus on the work that matters.</text></g>
+
+<g class="in i4" font-family="Arial,Helvetica,sans-serif">
+ <g filter="url(#sd2)"><rect x="40" y="298" width="146" height="78" rx="12" fill="#fff" stroke="#0f172a" stroke-width="2.5"/>
+ <rect x="196" y="298" width="146" height="78" rx="12" fill="#fff" stroke="#0f172a" stroke-width="2.5"/>
+ <rect x="352" y="298" width="146" height="78" rx="12" fill="#fff" stroke="#0f172a" stroke-width="2.5"/></g>
+ <g transform="translate(113 324)"><circle r="13" fill="#ffedd5"/><path d="M-3-8L-6 1h5l-2 7 8-10H0l3-6z" fill="#f97316"/></g>
+ <text x="113" y="356" text-anchor="middle" font-size="13" font-weight="800" fill="#0f172a">Event triggers</text><text x="113" y="369" text-anchor="middle" font-family="Courier New,monospace" font-size="9" fill="#64748b">WEBHOOK · SCHEDULE</text>
+ <g transform="translate(269 324)"><circle r="13" fill="#e0e7ff"/><rect x="-7" y="-6" width="14" height="11" rx="3" fill="#6366f1"/><circle cx="-3" cy="-1" r="1.6" fill="#fff"/><circle cx="3" cy="-1" r="1.6" fill="#fff"/></g>
+ <text x="269" y="356" text-anchor="middle" font-size="13" font-weight="800" fill="#0f172a">AI agents</text><text x="269" y="369" text-anchor="middle" font-family="Courier New,monospace" font-size="9" fill="#64748b">LLM · MEMORY · TOOLS</text>
+ <g transform="translate(425 324)"><circle r="13" fill="#dcfce7"/><circle cx="-4" cy="-3" r="3" fill="#16a34a"/><circle cx="5" cy="-4" r="3" fill="#16a34a"/><circle cx="0" cy="5" r="3" fill="#16a34a"/><path d="M-4-3L5-4 0 5z" stroke="#16a34a" fill="none"/></g>
+ <text x="425" y="356" text-anchor="middle" font-size="13" font-weight="800" fill="#0f172a">Integrations</text><text x="425" y="369" text-anchor="middle" font-family="Courier New,monospace" font-size="9" fill="#64748b">SHEETS · GMAIL · CHAT</text>
+</g>
+
+<g class="in i5" font-family="Arial,Helvetica,sans-serif" font-size="13.5" fill="#1e293b">
+ <rect x="40" y="398" width="10" height="10" fill="#f97316"/><text x="60" y="407.5">Lead capture with AI classification and smart routing</text>
+ <rect x="40" y="422" width="10" height="10" fill="#6366f1"/><text x="60" y="431.5">Automatic replies, reminders and team notifications</text>
+ <rect x="40" y="446" width="10" height="10" fill="#16a34a"/><text x="60" y="455.5">Data synced across Sheets, CRM and reporting dashboards</text>
+</g>
+
+<g class="in i6">
+ <text x="40" y="496" font-family="Courier New,monospace" font-size="11" letter-spacing="2" fill="#64748b">MY ROLE</text>
+ <g font-family="Courier New,monospace" font-size="11.5" font-weight="bold">
+ <rect x="112" y="481" width="132" height="24" rx="5" fill="#0f172a"/><text x="178" y="497" text-anchor="middle" fill="#fff">WORKFLOW DESIGN</text>
+ <rect x="252" y="481" width="120" height="24" rx="5" fill="#ea4b71"/><text x="312" y="497" text-anchor="middle" fill="#fff">AI INTEGRATION</text>
+ <rect x="380" y="481" width="118" height="24" rx="5" fill="#6366f1"/><text x="439" y="497" text-anchor="middle" fill="#fff">BUSINESS ANALYSIS</text></g>
+</g>
+
+<g filter="url(#sd)">
+ <rect x="526" y="68" width="668" height="412" rx="14" fill="#fff" stroke="#0f172a" stroke-width="3"/>
+ <rect x="534" y="76" width="652" height="6" rx="2" fill="#fda4af"/>
+</g>
+<circle cx="546" cy="94" r="5" fill="#f87171"/><circle cx="562" cy="94" r="5" fill="#fbbf24"/><circle cx="578" cy="94" r="5" fill="#4ade80"/>
+<rect x="600" y="82" width="330" height="24" rx="12" fill="#f1f5f9"/>
+<text x="618" y="99" font-family="Courier New,monospace" font-size="12" fill="#334155">localhost:5678/workflow/lead-ai</text>
+
+<g clip-path="url(#scr)">
+ <rect x="540" y="112" width="640" height="354" fill="#1f2130"/><rect x="540" y="112" width="640" height="354" fill="url(#cdots)"/>
+ <rect x="540" y="112" width="640" height="36" fill="#262838"/><path d="M540 148H1180" stroke="#3a3d4f"/>
+ <text x="556" y="135" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#f3f4f6">Lead → AI Agent → CRM</text>
+ <text x="728" y="135" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#9ca3af">+ Add tag</text>
+ <g font-family="Arial,Helvetica,sans-serif" font-size="11.5" font-weight="700"><text x="840" y="135" fill="#f3f4f6">Editor</text><path d="M838 146H878" stroke="#ea4b71" stroke-width="2.5"/><text x="892" y="135" fill="#9ca3af">Executions</text></g>
+ <text x="1056" y="135" font-family="Arial,Helvetica,sans-serif" font-size="11.5" fill="#d1d5db">Active</text>
+ <rect x="1096" y="123" width="30" height="16" rx="8" fill="#22c55e"/><circle cx="1118" cy="131" r="6" fill="#fff"/>
+ <rect x="1134" y="120" width="36" height="22" rx="5" fill="#3a3d4f"/><text x="1152" y="135" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#e5e7eb">Save</text>
+ <path id="c0" d="M638 287.0C664.0 287.0 664.0 287.0 690 287.0" stroke="#6b7280" stroke-width="2" fill="none"/><path class="flow" style="animation-delay:0.0s" d="M638 287.0C664.0 287.0 664.0 287.0 690 287.0" stroke="#22c55e" stroke-width="2.5" fill="none" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/><path d="M683 283.0l7 4-7 4" fill="#6b7280"/><path id="c1" d="M810 287.0C836.0 287.0 836.0 287.0 862 287.0" stroke="#6b7280" stroke-width="2" fill="none"/><path class="flow" style="animation-delay:1.0s" d="M810 287.0C836.0 287.0 836.0 287.0 862 287.0" stroke="#22c55e" stroke-width="2.5" fill="none" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/><path d="M855 283.0l7 4-7 4" fill="#6b7280"/><path id="c2" d="M932 287.0C979.0 287.0 979.0 186.0 1026 186.0" stroke="#6b7280" stroke-width="2" fill="none"/><path class="flow" style="animation-delay:2.0s" d="M932 287.0C979.0 287.0 979.0 186.0 1026 186.0" stroke="#22c55e" stroke-width="2.5" fill="none" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/><path d="M1019 182.0l7 4-7 4" fill="#6b7280"/><path id="c3" d="M932 287.0C979.0 287.0 979.0 282.0 1026 282.0" stroke="#6b7280" stroke-width="2" fill="none"/><path class="flow" style="animation-delay:2.15s" d="M932 287.0C979.0 287.0 979.0 282.0 1026 282.0" stroke="#22c55e" stroke-width="2.5" fill="none" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/><path d="M1019 278.0l7 4-7 4" fill="#6b7280"/><path id="c4" d="M932 287.0C979.0 287.0 979.0 378.0 1026 378.0" stroke="#6b7280" stroke-width="2" fill="none"/><path class="flow" style="animation-delay:2.3s" d="M932 287.0C979.0 287.0 979.0 378.0 1026 378.0" stroke="#22c55e" stroke-width="2.5" fill="none" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/><path d="M1019 374.0l7 4-7 4" fill="#6b7280"/>
+ <g font-family="Arial,Helvetica,sans-serif">
+ <path d="M725 332V376" stroke="#6b7280" stroke-width="2" stroke-dasharray="4 4"/><path d="M775 332V376" stroke="#6b7280" stroke-width="2" stroke-dasharray="4 4"/>
+ <rect x="718" y="328" width="14" height="8" rx="2" fill="#4b4f63"/><rect x="768" y="328" width="14" height="8" rx="2" fill="#4b4f63"/>
+ <g transform="translate(725 392)"><circle r="18" fill="#2b2d3a" stroke="#4b4f63" stroke-width="2"/><circle r="13" fill="#10a37f"/><path d="M-5-5l5 3 5-3M0-2v8" stroke="#fff" stroke-width="2" fill="none"/></g>
+ <g transform="translate(775 392)"><circle r="18" fill="#2b2d3a" stroke="#4b4f63" stroke-width="2"/><circle r="13" fill="#8b5cf6"/><ellipse cy="-4" rx="6" ry="2.5" fill="none" stroke="#fff" stroke-width="1.8"/><path d="M-6-4v8a6 2.5 0 0 0 12 0v-8" fill="none" stroke="#fff" stroke-width="1.8"/></g>
+ <text x="725" y="425" text-anchor="middle" font-size="9.5" fill="#9ca3af">Chat Model</text>
+ <text x="775" y="425" text-anchor="middle" font-size="9.5" fill="#9ca3af">Memory</text>
+</g>
+ <g>
+ <path d="M603.0 252H628a10 10 0 0 1 10 10V312a10 10 0 0 1-10 10H603.0a35.0 35.0 0 0 1 0-70z" fill="#2b2d3a" stroke="#4b4f63" stroke-width="2"/>
+ <rect class="glow" style="animation-delay:0s" x="566" y="250" width="74" height="74" rx="37.0" fill="none" stroke="#22c55e" stroke-width="3"/>
+ <g transform="translate(603.0 287.0) scale(1)"><circle r="18" fill="#f97316"/><path d="M-4-10L-8 2h7l-3 10 11-14H0l4-8z" fill="#fff"/></g>
+ <g class="ok" style="animation-delay:0s"><circle cx="634" cy="256" r="9" fill="#22c55e" stroke="#1f2130" stroke-width="2"/><path d="M629.5 256l3 3 5.5-6" stroke="#fff" stroke-width="2.2" fill="none"/></g>
+ <text x="603.0" y="339" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11.5" font-weight="700" fill="#e5e7eb" stroke="#1f2130" stroke-width="4" paint-order="stroke">Webhook</text>
+ <text x="603.0" y="353" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9.5" fill="#9ca3af" stroke="#1f2130" stroke-width="4" paint-order="stroke">New lead</text>
+</g><g>
+ <rect x="690" y="242" width="120" height="90" rx="10" fill="#2b2d3a" stroke="#4b4f63" stroke-width="2"/>
+ <rect class="glow" style="animation-delay:0.8s" x="688" y="240" width="124" height="94" rx="12" fill="none" stroke="#22c55e" stroke-width="3"/>
+ <g transform="translate(750.0 287.0) scale(1)"><rect x="-17" y="-14" width="34" height="28" rx="8" fill="#6366f1"/><circle cx="-7" cy="-1" r="4" fill="#fff"/><circle cx="7" cy="-1" r="4" fill="#fff"/><path d="M-6 8h12" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><path d="M0-14v-6" stroke="#6366f1" stroke-width="3"/><circle cy="-22" r="3" fill="#6366f1"/></g>
+ <g class="ok" style="animation-delay:0.8s"><circle cx="806" cy="246" r="9" fill="#22c55e" stroke="#1f2130" stroke-width="2"/><path d="M801.5 246l3 3 5.5-6" stroke="#fff" stroke-width="2.2" fill="none"/></g>
+ <text x="750.0" y="349" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11.5" font-weight="700" fill="#e5e7eb" stroke="#1f2130" stroke-width="4" paint-order="stroke">AI Agent</text>
+ <text x="750.0" y="363" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9.5" fill="#9ca3af" stroke="#1f2130" stroke-width="4" paint-order="stroke">Classify &amp; summarise</text>
+</g><g>
+ <rect x="862" y="252" width="70" height="70" rx="10" fill="#2b2d3a" stroke="#4b4f63" stroke-width="2"/>
+ <rect class="glow" style="animation-delay:1.8s" x="860" y="250" width="74" height="74" rx="12" fill="none" stroke="#22c55e" stroke-width="3"/>
+ <g transform="translate(897.0 287.0) scale(1)"><circle r="18" fill="#0ea5e9"/><path d="M-9-6h8l8 12h4M-9 6h8l8-12h4" stroke="#fff" stroke-width="2.4" fill="none"/><path d="M8-9l4 3-4 3M8 3l4 3-4 3" stroke="#fff" stroke-width="2" fill="none"/></g>
+ <g class="ok" style="animation-delay:1.8s"><circle cx="928" cy="256" r="9" fill="#22c55e" stroke="#1f2130" stroke-width="2"/><path d="M923.5 256l3 3 5.5-6" stroke="#fff" stroke-width="2.2" fill="none"/></g>
+ <text x="897.0" y="339" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11.5" font-weight="700" fill="#e5e7eb" stroke="#1f2130" stroke-width="4" paint-order="stroke">Switch</text>
+ <text x="897.0" y="353" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9.5" fill="#9ca3af" stroke="#1f2130" stroke-width="4" paint-order="stroke">Route by intent</text>
+</g><g>
+ <rect x="1026" y="158" width="56" height="56" rx="10" fill="#2b2d3a" stroke="#4b4f63" stroke-width="2"/>
+ <rect class="glow" style="animation-delay:2.6s" x="1024" y="156" width="60" height="60" rx="12" fill="none" stroke="#22c55e" stroke-width="3"/>
+ <g transform="translate(1054.0 186.0) scale(0.8)"><rect x="-13" y="-16" width="26" height="32" rx="3" fill="#16a34a"/><rect x="-8" y="-7" width="16" height="15" fill="#fff"/><path d="M-8-2h16M-8 3h16M0-7v15" stroke="#16a34a" stroke-width="1.6"/></g>
+ <g class="ok" style="animation-delay:2.6s"><circle cx="1078" cy="162" r="9" fill="#22c55e" stroke="#1f2130" stroke-width="2"/><path d="M1073.5 162l3 3 5.5-6" stroke="#fff" stroke-width="2.2" fill="none"/></g>
+ <text x="1054.0" y="231" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11.5" font-weight="700" fill="#e5e7eb" stroke="#1f2130" stroke-width="4" paint-order="stroke">Google Sheets</text>
+ <text x="1054.0" y="245" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9.5" fill="#9ca3af" stroke="#1f2130" stroke-width="4" paint-order="stroke">Append row</text>
+</g><g>
+ <rect x="1026" y="254" width="56" height="56" rx="10" fill="#2b2d3a" stroke="#4b4f63" stroke-width="2"/>
+ <rect class="glow" style="animation-delay:2.75s" x="1024" y="252" width="60" height="60" rx="12" fill="none" stroke="#22c55e" stroke-width="3"/>
+ <g transform="translate(1054.0 282.0) scale(0.8)"><circle r="18" fill="#0ea5e9"/><path d="M-10 0l20-8-4 18-6-5-3 4v-6l9-8-11 7z" fill="#fff"/></g>
+ <g class="ok" style="animation-delay:2.75s"><circle cx="1078" cy="258" r="9" fill="#22c55e" stroke="#1f2130" stroke-width="2"/><path d="M1073.5 258l3 3 5.5-6" stroke="#fff" stroke-width="2.2" fill="none"/></g>
+ <text x="1054.0" y="327" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11.5" font-weight="700" fill="#e5e7eb" stroke="#1f2130" stroke-width="4" paint-order="stroke">Telegram</text>
+ <text x="1054.0" y="341" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9.5" fill="#9ca3af" stroke="#1f2130" stroke-width="4" paint-order="stroke">Notify sales</text>
+</g><g>
+ <rect x="1026" y="350" width="56" height="56" rx="10" fill="#2b2d3a" stroke="#4b4f63" stroke-width="2"/>
+ <rect class="glow" style="animation-delay:2.9s" x="1024" y="348" width="60" height="60" rx="12" fill="none" stroke="#22c55e" stroke-width="3"/>
+ <g transform="translate(1054.0 378.0) scale(0.8)"><rect x="-16" y="-11" width="32" height="22" rx="3" fill="#ef4444"/><path d="M-16-9l16 11 16-11" stroke="#fff" stroke-width="2.2" fill="none"/></g>
+ <g class="ok" style="animation-delay:2.9s"><circle cx="1078" cy="354" r="9" fill="#22c55e" stroke="#1f2130" stroke-width="2"/><path d="M1073.5 354l3 3 5.5-6" stroke="#fff" stroke-width="2.2" fill="none"/></g>
+ <text x="1054.0" y="423" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11.5" font-weight="700" fill="#e5e7eb" stroke="#1f2130" stroke-width="4" paint-order="stroke">Gmail</text>
+ <text x="1054.0" y="437" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9.5" fill="#9ca3af" stroke="#1f2130" stroke-width="4" paint-order="stroke">Auto reply</text>
+</g>
+ <circle r="4.5" fill="#86efac" opacity="0"><animateMotion dur="8s" begin="0.25s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.1;1" calcMode="linear"><mpath href="#c0"/></animateMotion><animate attributeName="opacity" dur="8s" begin="0.25s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.1;0.11;1"/></circle><circle r="4.5" fill="#86efac" opacity="0"><animateMotion dur="8s" begin="1.25s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.1;1" calcMode="linear"><mpath href="#c1"/></animateMotion><animate attributeName="opacity" dur="8s" begin="1.25s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.1;0.11;1"/></circle><circle r="4.5" fill="#86efac" opacity="0"><animateMotion dur="8s" begin="2.25s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.1;1" calcMode="linear"><mpath href="#c2"/></animateMotion><animate attributeName="opacity" dur="8s" begin="2.25s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.1;0.11;1"/></circle><circle r="4.5" fill="#86efac" opacity="0"><animateMotion dur="8s" begin="2.4s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.1;1" calcMode="linear"><mpath href="#c3"/></animateMotion><animate attributeName="opacity" dur="8s" begin="2.4s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.1;0.11;1"/></circle><circle r="4.5" fill="#86efac" opacity="0"><animateMotion dur="8s" begin="2.55s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.1;1" calcMode="linear"><mpath href="#c4"/></animateMotion><animate attributeName="opacity" dur="8s" begin="2.55s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.1;0.11;1"/></circle>
+ <g font-family="Arial,Helvetica,sans-serif"><rect x="552" y="426" width="28" height="28" rx="6" fill="#2b2d3a" stroke="#3a3d4f"/><text x="566" y="445" text-anchor="middle" font-size="16" fill="#d1d5db">+</text>
+ <rect x="584" y="426" width="28" height="28" rx="6" fill="#2b2d3a" stroke="#3a3d4f"/><text x="598" y="445" text-anchor="middle" font-size="16" fill="#d1d5db">−</text>
+ <rect x="790.0" y="424" width="140" height="30" rx="7" fill="#ea4b71"/><text x="866.0" y="444" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">Test workflow</text><path d="M804.0 433l9 6-9 6z" fill="#fff"/></g>
+ <g class="toast"><rect x="720.0" y="158" width="240" height="40" rx="8" fill="#14532d" stroke="#22c55e"/>
+ <circle cx="740.0" cy="178" r="9" fill="#22c55e"/><path d="M735.5 178l3 3 5.5-6" stroke="#fff" stroke-width="2.2" fill="none"/>
+ <text x="756.0" y="182" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" fill="#dcfce7">Workflow executed successfully</text></g>
+</g>
+<rect x="540" y="112" width="640" height="354" rx="4" fill="none" stroke="#0f172a" stroke-width="2"/>
+
+<g class="f1"><g filter="url(#sd2)"><rect x="1030" y="76" width="150" height="44" rx="12" fill="#fff" stroke="#0f172a" stroke-width="2.5"/></g>
+ <g transform="translate(1054 98)"><circle r="12" fill="#e0e7ff"/><path class="spin" d="M-6 0a6 6 0 1 1 2 4.5" stroke="#6366f1" stroke-width="2.4" fill="none"/></g>
+ <text x="1074" y="96" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="900" fill="#0f172a">Auto-sync</text><text x="1074" y="112" font-family="Courier New,monospace" font-size="10" fill="#64748b">SHEETS · CRM</text></g>
+<g transform="translate(0 16)"><g class="f2"><g filter="url(#sd2)"><rect x="494" y="408" width="164" height="46" rx="12" fill="#fff" stroke="#0f172a" stroke-width="2.5"/></g>
+ <rect x="508" y="420" width="22" height="22" rx="6" fill="#ffe4e6"/><path d="M519 424l2.2 4.6 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5-3.6-3.5 5-.7z" fill="#ea4b71"/>
+ <text x="538" y="429" font-family="Courier New,monospace" font-size="10" fill="#64748b">AI CLASSIFIED</text>
+ <text x="538" y="445" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="900" fill="#0f172a">Hot lead → Sales</text></g></g>
+<g transform="translate(0 16)"><g class="f3"><g filter="url(#sd2)"><rect x="1016" y="442" width="164" height="44" rx="12" fill="url(#t1)" stroke="#0f172a" stroke-width="2.5"/></g>
+ <path class="star" d="M1038 452l3.2 6.6 7.2 1-5.2 5 1.2 7.2-6.4-3.4-6.4 3.4 1.2-7.2-5.2-5 7.2-1z" fill="#fff"/>
+ <text x="1056" y="469" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="900" fill="#fff">No manual work</text></g></g>
+
+<path d="M40 524H1160" stroke="#ea4b71" stroke-width="4"/>
+</svg>
