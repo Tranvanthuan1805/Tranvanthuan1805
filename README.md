@@ -4,7 +4,7 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/divider-pixel.svg" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/divider-walk.svg" width="100%" alt="Divider: a small team walking across the page" />
 
 <img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/tech-stack-pro.svg" width="100%" alt="Tech stack: Languages (Java, TypeScript, JavaScript, Python, C, C++); Frontend (React, Next.js, Tailwind, HTML5, CSS); Backend and database (Spring Boot, Node.js, Express, MySQL, MongoDB, Supabase); Cloud and DevOps (Docker, AWS, Vercel); Tools and design (Git and GitHub, Figma, VS Code); AI engineering pipeline with local LLMs (Llama, Qwen, Gemma on Ollama and LM Studio, fine-tuning), LangChain, LlamaIndex, MCP, n8n, pgvector and Pinecone, shipping chatbots, RAG, agents and AI grading." />
 
@@ -12,7 +12,7 @@
 
 <img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/about-pro.svg" width="100%" alt="About and expertise. I turn ideas into products people can use. Trần Văn Thuần (Felix), Software Engineering student at FPT University and Founder and CEO of DUOTECH TECHNOLOGY. Career path: Fullstack Developer to Tech Lead or Project Manager. Now building VITEC. Leading developers, marketing, sales and interns. Expertise: Software Engineering, AI Applications, Product and Leadership." />
 
-<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/divider-pixel.svg" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/divider-walk.svg" width="100%" alt="Divider: a small team walking across the page" />
 
 <img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/stage-work.svg" width="100%" alt="Selected Work" />
 
@@ -32,7 +32,7 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/divider-pixel.svg" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/divider-walk.svg" width="100%" alt="Divider: a small team walking across the page" />
 
 <img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/stage-highlights.svg" width="100%" alt="Highlights" />
 
@@ -42,7 +42,7 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/divider-pixel.svg" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/divider-walk.svg" width="100%" alt="Divider: a small team walking across the page" />
 
 <img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/stage-activity.svg" width="100%" alt="GitHub Activity" />
 
@@ -68,7 +68,7 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/divider-pixel.svg" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/divider-walk.svg" width="100%" alt="Divider: a small team walking across the page" />
 
 <img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/stage-connect.svg" width="100%" alt="Let's Connect" />
 
