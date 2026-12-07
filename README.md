@@ -6,35 +6,11 @@
 
 <img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/divider-pixel.svg" width="100%" alt="" />
 
-<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/tech-stack-pro.svg" width="100%" alt="Tech stack in six groups. Languages: Java, TypeScript, JavaScript, Python, C, C++. Frontend: React, Next.js, Tailwind, HTML5, CSS. Backend and database: Spring Boot, Node.js, Express, MySQL, MongoDB, Supabase. Cloud and DevOps: Docker, AWS, Vercel. AI and automation: Claude, Gemini, n8n. Tools and design: Git and GitHub, Figma, VS Code. Core: Java, Spring Boot, React, Next.js, TypeScript, SQL. Working: Node.js, Express, MySQL, MongoDB, Supabase, Docker. Growing: AWS, LLM and AI APIs, workflow automation." />
-
-<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/divider-pixel.svg" width="100%" alt="" />
-
-<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/stage-about.svg" width="100%" alt="About Me" />
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/about-animated.svg" width="100%" alt="Pixel player card: Tran Van Thuan (Felix), Founder and CEO of DUOTECH TECHNOLOGY, Software Engineering student at FPT University." />
+<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/tech-stack-pro.svg" width="100%" alt="Tech stack: Languages (Java, TypeScript, JavaScript, Python, C, C++); Frontend (React, Next.js, Tailwind, HTML5, CSS); Backend and database (Spring Boot, Node.js, Express, MySQL, MongoDB, Supabase); Cloud and DevOps (Docker, AWS, Vercel); Tools and design (Git and GitHub, Figma, VS Code); AI engineering pipeline with local LLMs (Llama, Qwen, Gemma on Ollama and LM Studio, fine-tuning), LangChain, LlamaIndex, MCP, n8n, pgvector and Pinecone, shipping chatbots, RAG, agents and AI grading." />
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/terminal.svg" width="96%" alt="Terminal: whoami. Name Trần Văn Thuần (Felix), role Founder and CEO of DUOTECH TECHNOLOGY, study Software Engineering at FPT University, focus Fullstack, AI applications, Product." />
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/profile-table.svg" width="96%" alt="Player stats: role Founder and CEO; education Software Engineering at FPT University; career path Fullstack Developer to Tech Lead or Project Manager; now building VITEC; leading a cross-functional team." />
-
-</div>
-
-<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/divider-pixel.svg" width="100%" alt="" />
-
-<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/stage-expertise.svg" width="100%" alt="Expertise" />
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/expertise.svg" width="100%" alt="Expertise cards: Software Engineering, AI Applications, Product and Leadership." />
-
-</div>
+<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/about-pro.svg" width="100%" alt="About and expertise. I turn ideas into products people can use. Trần Văn Thuần (Felix), Software Engineering student at FPT University and Founder and CEO of DUOTECH TECHNOLOGY. Career path: Fullstack Developer to Tech Lead or Project Manager. Now building VITEC. Leading developers, marketing, sales and interns. Expertise: Software Engineering, AI Applications, Product and Leadership." />
 
 <img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/divider-pixel.svg" width="100%" alt="" />
 
