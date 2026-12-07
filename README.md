@@ -6,25 +6,7 @@
 
 <img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/divider-pixel.svg" width="100%" alt="" />
 
-<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/stage-stack.svg" width="100%" alt="Tech Stack" />
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/tech-marquee.svg" width="100%" alt="Scrolling tech stack: Java, Spring Boot, React, Next.js, TypeScript, Node.js, SQL, Docker, AI." />
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/loupe-tech.svg" width="100%" alt="Technology stack with a moving magnifying glass and perspective grid." />
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/tech-gold-miner.svg" width="96%" alt="Inventory: C, C++, Java, Python, JavaScript, TypeScript; HTML, CSS, React, Next.js, Tailwind; Node.js, Express, Supabase, MySQL, MongoDB, Docker, AWS; Git, GitHub, Vercel, Figma, VS Code." />
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/skill-bars.svg" width="96%" alt="Skill levels: Core is Java, Spring Boot, React, Next.js, TypeScript, SQL. Working is Node.js, Express, MySQL, MongoDB, Supabase, Docker. Growing is AWS, LLM and AI APIs, workflow automation." />
-
-</div>
+<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/tech-stack-pro.svg" width="100%" alt="Tech stack in six groups. Languages: Java, TypeScript, JavaScript, Python, C, C++. Frontend: React, Next.js, Tailwind, HTML5, CSS. Backend and database: Spring Boot, Node.js, Express, MySQL, MongoDB, Supabase. Cloud and DevOps: Docker, AWS, Vercel. AI and automation: Claude, Gemini, n8n. Tools and design: Git and GitHub, Figma, VS Code. Core: Java, Spring Boot, React, Next.js, TypeScript, SQL. Working: Node.js, Express, MySQL, MongoDB, Supabase, Docker. Growing: AWS, LLM and AI APIs, workflow automation." />
 
 <img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/divider-pixel.svg" width="100%" alt="" />
 
