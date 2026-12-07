@@ -86,10 +86,6 @@
 
 <a href="https://smarthomework.com.vn"><img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/project-smarthomework.svg" width="100%" alt="Featured project SmartHomework (smarthomework.com.vn): an English homework and AI speaking-practice platform for Vietnamese schools, built and run by DUOTECH, used by about 10,000 students in about 100 classes. Role: Fullstack Developer, Business Analyst, Project Manager." /></a>
 
-<br/><br/>
-
-<img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/selected-work-gallery.svg" width="100%" alt="Selected work as a Morph-inspired perspective print wall: EZ Luyện Thi, TAM THANH AYO, AI Construction Management, Hotel and Business Systems, and 3D Ticketing Experience." />
-
 </div>
 
 <img src="https://raw.githubusercontent.com/Tranvanthuan1805/Tranvanthuan1805/main/assets/divider-pixel.svg" width="100%" alt="" />
